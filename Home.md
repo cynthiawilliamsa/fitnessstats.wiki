@@ -5,10 +5,12 @@ This is a full stack tracking app for personal trainers and their clients. Curre
 ### Landing: 
 A snapshot view of the user's most recent stats entered. 
 
+[[https://github.com/cynthiawilliamsa/fitnessstats/blob/master/landing.png]]
+
 ### New Entry: 
 
 A form that allowed user to enter a new set of stats.
-[[https://github.com/cynthiawilliamsa/fitnessstats/master/landing.png]]
+
  
 ### Progress: 
 Displays all user entries. Upon click of date, a modal pops up to provide detail stats entered for that date.
