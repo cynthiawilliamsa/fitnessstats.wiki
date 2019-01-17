@@ -11,9 +11,20 @@ A snapshot view of the user's most recent stats entered.
 
 A form that allowed user to enter a new set of stats.
 
+[[https://github.com/cynthiawilliamsa/fitnessstats/blob/master/newentry.png]]
+
  
 ### Progress: 
 Displays all user entries. Upon click of date, a modal pops up to provide detail stats entered for that date.
+
+Entry lising:
+
+[[https://github.com/cynthiawilliamsa/fitnessstats/blob/master/progress1.png]]
+
+
+Modal:
+[[https://github.com/cynthiawilliamsa/fitnessstats/blob/master/progressmodal.png]]
+
 
 ## Build Tools / Stack: 
 
